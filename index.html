@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glovo Menu Image Scraper (Offline Mode)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Glovo Menu Image Scraper</h1>
+    <p>🧠 Step-by-step:</p>
+    <ol>
+      <li>Open a Glovo restaurant menu in your browser</li>
+      <li>Scroll until all dishes are visible</li>
+      <li>Right-click → “Inspect” (or press <b>Ctrl+Shift+I</b>)</li>
+      <li>In the Elements tab, right-click the &lt;body&gt; → Copy → Copy outerHTML</li>
+      <li>Paste the HTML below ⬇️</li>
+    </ol>
+
+    <textarea id="htmlInput" placeholder="Paste the fully rendered HTML of the menu page here"></textarea>
+    <button id="parseBtn">Extract Images</button>
+
+    <table id="resultTable">
+      <thead>
+        <tr>
+          <th>Image</th>
+          <th>URL</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <script src="glovo-scraper.js"></script>
+</body>
+</html>
+
